@@ -25,3 +25,8 @@ Here I will describe the algorithms we use:
 6. TSP - Calculates the shortest distances between each of the nodes received as a parameter, for each of the other nodes in the list. Saves everything in HashMaps. Then it passes on all possible permutations of the nodes that received as a parameter, and saves the shortest path that received that passes through all these nodes.  Finally, it goes over the HashMaps that were calculated at the beginning of the function, to find the path in the original graph.
 
 **Graph_GUI class** - In this class, it is possible to load a graph file, as the format specified above, saving a graph into the file, and each of the algorithms in the Graph_Algo class can be run on the loaded graph and the results are being seen in the console. If an algorithm requires an input, then the input must be entered correctly in the inputs.
+
+Sources:
+* https://en.wikipedia.org/wiki/Shortest_path_problem
+* https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
+
